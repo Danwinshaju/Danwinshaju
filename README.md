@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#projects">Projects</a>　·　<a href="#tech-stack">Tools</a>　·　<a href="#experience">Experience</a>　·　<a href="#achievements">Achievements</a>　·　<a href="#space-arcade">Arcade</a>
+  <a href="#projects">Projects</a>　·　<a href="#contributions">Contributions</a>　·　<a href="#tech-stack">Tools</a>　·　<a href="#experience">Experience</a>　·　<a href="#achievements">Achievements</a>　·　<a href="#space-arcade">Arcade</a>
 </p>
 
 > I build full-stack web apps and computer vision tools. At Walkaroo, I help turn production and sales workflows into in-house applications.
@@ -16,35 +16,109 @@
 
 ## Projects
 
+<img src="assets/arcade/section-projects.png" width="100%" alt="">
+
+### Recently updated
+
 <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://danwinshaju.github.io/Danwin-portfolio/astrovision-case-study.html"><img src="assets/observatory-astrovision.jpg" width="100%" alt="Preview of the AstroVision AI interface"></a>
-      <h3>AstroVision AI</h3>
-      <p>Classifies astronomical images with EfficientNet-B0, PyTorch and FastAPI.</p>
-      <a href="https://github.com/Danwinshaju/AstroVision-AI">Source</a> · <a href="https://danwinshaju.github.io/Danwin-portfolio/astrovision-case-study.html">Case study ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://danwinshaju.github.io/Danwin-portfolio/teamflow-case-study.html"><img src="assets/observatory-teamflow.jpg" width="100%" alt="Preview of the TeamFlow dashboard"></a>
-      <h3>TeamFlow</h3>
-      <p>Manages team projects, tasks and permissions with Next.js and PostgreSQL.</p>
-      <a href="https://github.com/Danwinshaju/TeamFlow">Source</a> · <a href="https://danwinshaju.github.io/Danwin-portfolio/teamflow-case-study.html">Case study ↗</a>
-    </td>
-  </tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/Danwin-portfolio"><img src="assets/arcade/danwin-portfolio.png" width="100%" alt="Portfolio"></a>
+    <p>Case studies, experience and certificates.</p>
+    <a href="https://danwinshaju.github.io/Danwin-portfolio/">Live portfolio ↗</a> · <sub>Last push · 17 Dec 2026</sub>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/calling-module-app"><img src="assets/arcade/calling-module-app.png" width="100%" alt="Calling Module"></a>
+    <p>React and FastAPI voice and video calls using WebRTC.</p>
+    <sub>Last push · 09 Dec 2026</sub>
+  </td>
+</tr>
+</table>
+
+### Project library
+
+<table width="100%">
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/TeamFlow"><img src="assets/arcade/teamflow.png" width="100%" alt="TeamFlow"></a>
+    <p>Projects, tasks and team permissions with Next.js and PostgreSQL.</p>
+    <a href="https://github.com/Danwinshaju/TeamFlow">Open repository ↗</a> · <a href="https://danwinshaju.github.io/Danwin-portfolio/teamflow-case-study.html">Case study ↗</a>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/AstroVision-AI"><img src="assets/arcade/astrovision-ai.png" width="100%" alt="AstroVision AI"></a>
+    <p>Astronomical image classification with PyTorch and FastAPI.</p>
+    <a href="https://github.com/Danwinshaju/AstroVision-AI">Open repository ↗</a> · <a href="https://danwinshaju.github.io/Danwin-portfolio/astrovision-case-study.html">Case study ↗</a>
+  </td>
+</tr>
 </table>
 
 <details>
-<summary>Explore 5 more projects</summary>
+<summary>Browse the remaining 8 projects</summary>
 
-- **[GreenNest](https://github.com/Danwinshaju/GreenNest)** · Search plants and save a cart and wishlist with React and MongoDB. [Live demo ↗](https://danwinshaju.github.io/GreenNest/)
-- **[AquaGuard AI](https://github.com/Danwinshaju/AquaGuard-AI)** · Analyze pool video for early signs of danger and review incidents privately. [Case study ↗](https://danwinshaju.github.io/Danwin-portfolio/aquaguard-case-study.html)
-- **[NEXA Gaming](https://github.com/Danwinshaju/NEXA-GAMING-WEB-PAGE)** · Browse gaming accessories in a responsive React storefront. [Live demo ↗](https://danwinshaju.github.io/NEXA-GAMING-WEB-PAGE/)
-- **[Vogue Vivant](https://github.com/Danwinshaju/vogue-vivant)** · Explore fashion stories in a responsive magazine layout. [Live demo ↗](https://danwinshaju.github.io/vogue-vivant/)
-- **[Savora](https://github.com/Danwinshaju/savora)** · Browse an interactive restaurant menu by category. [Live demo ↗](https://danwinshaju.github.io/savora/)
+<table width="100%">
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/shopnest"><img src="assets/arcade/shopnest.png" width="100%" alt="ShopNest"></a>
+    <p>A React and Vite storefront project.</p>
+    <a href="https://github.com/Danwinshaju/shopnest">Open repository ↗</a>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/GreenNest"><img src="assets/arcade/greennest.png" width="100%" alt="GreenNest"></a>
+    <p>Plant storefront with a persistent cart and wishlist.</p>
+    <a href="https://github.com/Danwinshaju/GreenNest">Open repository ↗</a> · <a href="https://danwinshaju.github.io/GreenNest/">Demo ↗</a>
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/Nexa-react"><img src="assets/arcade/nexa-react.png" width="100%" alt="Nexa React"></a>
+    <p>Full-stack gaming store with filters, checkout and an Express API.</p>
+    <a href="https://github.com/Danwinshaju/Nexa-react">Open repository ↗</a>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/vogue-vivant"><img src="assets/arcade/vogue-vivant.png" width="100%" alt="Vogue Vivant"></a>
+    <p>Responsive fashion magazine with Bootstrap.</p>
+    <a href="https://github.com/Danwinshaju/vogue-vivant">Open repository ↗</a> · <a href="https://danwinshaju.github.io/vogue-vivant/">Demo ↗</a>
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/savora"><img src="assets/arcade/savora.png" width="100%" alt="Savora"></a>
+    <p>Restaurant menu with category browsing.</p>
+    <a href="https://github.com/Danwinshaju/savora">Open repository ↗</a> · <a href="https://danwinshaju.github.io/savora/">Demo ↗</a>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/NEXA-GAMING-WEB-PAGE"><img src="assets/arcade/nexa-gaming-web-page.png" width="100%" alt="NEXA Gaming"></a>
+    <p>Gaming accessories and custom PC storefront.</p>
+    <a href="https://github.com/Danwinshaju/NEXA-GAMING-WEB-PAGE">Open repository ↗</a> · <a href="https://danwinshaju.github.io/NEXA-GAMING-WEB-PAGE/">Demo ↗</a>
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/AquaGuard-AI"><img src="assets/arcade/aquaguard-ai.png" width="100%" alt="AquaGuard AI"></a>
+    <p>Pool video analysis and private incident review.</p>
+    <a href="https://github.com/Danwinshaju/AquaGuard-AI">Open repository ↗</a> · <a href="https://danwinshaju.github.io/Danwin-portfolio/aquaguard-case-study.html">Case study ↗</a>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Danwinshaju/digital-portfolio"><img src="assets/arcade/digital-portfolio.png" width="100%" alt="Digital Portfolio"></a>
+    <p>An earlier personal portfolio.</p>
+    <a href="https://github.com/Danwinshaju/digital-portfolio">Open repository ↗</a>
+  </td>
+</tr>
+</table>
 
 </details>
 
+[All repositories ↗](https://github.com/Danwinshaju?tab=repositories) · [Teams, empty repository ↗](https://github.com/Danwinshaju/Teams)
+
+## Contributions
+
+<a href="https://github.com/Danwinshaju?tab=overview"><img src="assets/arcade/contributions.png" width="100%" alt="GitHub contribution map showing 178 contributions from 14 Dec 2025 to 17 Dec 2026."></a>
+
+Snapshot from the public GitHub calendar on 17 Dec 2026. [View live GitHub activity ↗](https://github.com/Danwinshaju?tab=overview)
+
 ## Tech stack
+
+<img src="assets/arcade/section-tools.png" width="100%" alt="">
 
 ### Interfaces
 
@@ -92,6 +166,8 @@ I use Git and GitHub for version control, Postman to check API requests, and VS 
 
 ## Experience
 
+<img src="assets/arcade/section-experience.png" width="100%" alt="">
+
 **Nov 2026 – Present**<br>
 **Digitalization Officer Trainee · Walkaroo**<br>
 Map how materials, production, and sales teams exchange information and help specify the internal tools they need.
@@ -114,6 +190,8 @@ Sri Krishna Adithya College of Arts and Science · May 2023 – Mar 2026. [Educa
 </details>
 
 ## Achievements
+
+<img src="assets/arcade/section-achievements.png" width="100%" alt="">
 
 **[Research Paper Publication](https://raw.githubusercontent.com/Danwinshaju/Danwin-portfolio/main/assets/certificates/previews/paper-presentation.webp)** · IJSRET · Mar-Apr 2026
 
@@ -138,6 +216,8 @@ Sri Krishna Adithya College of Arts and Science · May 2023 – Mar 2026. [Educa
 </details>
 
 ## Space arcade
+
+<img src="assets/arcade/section-games.png" width="100%" alt="">
 
 <details>
 <summary>Play Airlock Jump</summary>
@@ -206,4 +286,4 @@ Signal rejected. The 16s position is 0.
 
 </details>
 
-<sub>[Milky Way image source](https://images.nasa.gov/details/PIA12348) · NASA/JPL-Caltech/ESA/CXC/STScI. [Technology icons](https://github.com/devicons/devicon) · Devicon.</sub>
+<sub>[Technology icons](https://github.com/devicons/devicon) · Devicon.</sub>
