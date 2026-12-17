@@ -1,6 +1,5 @@
-<h2>Hi, I’m Danwin Shaju 👋</h2>
+<img width="100%" src="assets/lunar-cover.jpg" alt="Danwin Shaju — web development and data science against a black-and-white Moon and starfield">
 
-![Animated cover for Danwin Shaju, web development and data science](assets/cover.gif)
 <p align="center">MERN stack developer · B.Sc. Data Science · Digitalization Officer Trainee at Walkaroo</p>
 <p align="center"><a href="https://danwinshaju.github.io/Danwin-portfolio/">Portfolio</a>　·　<a href="https://www.linkedin.com/in/danwin-shaju/">LinkedIn</a></p>
 
@@ -22,7 +21,11 @@ const danwin = {
 
 I build web apps and machine learning tools. At Walkaroo, I map how information moves between planning, production and sales so our team can build tools around those workflows.
 
-[![React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Python and PyTorch](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,express,mongodb,postgres,python,pytorch)](#projects)
+| Web development | Databases | Data science |
+| --- | --- | --- |
+| `React` `Next.js` `TypeScript` `Node.js` `Express` | `MongoDB` `PostgreSQL` | `Python` `PyTorch` `FastAPI` `Power BI` |
+
+<img width="100%" src="assets/starfield.jpg" alt="">
 
 ## Projects
 
@@ -33,7 +36,7 @@ I build web apps and machine learning tools. At Walkaroo, I map how information 
 
 </details>
 
-<details><summary><b>AI · 2</b></summary>
+<details open><summary><b>AI · 2</b></summary>
 
 - **[AstroVision AI](https://github.com/Danwinshaju/AstroVision-AI)** · Classify astronomical images with EfficientNet-B0, PyTorch and FastAPI. [Case study ↗](https://danwinshaju.github.io/Danwin-portfolio/astrovision-case-study.html)
 - **[AquaGuard AI](https://github.com/Danwinshaju/AquaGuard-AI)** · Analyze pool video for early signs of danger and review incidents privately. [Case study ↗](https://danwinshaju.github.io/Danwin-portfolio/aquaguard-case-study.html)
@@ -48,6 +51,8 @@ I build web apps and machine learning tools. At Walkaroo, I map how information 
 
 </details>
 
+
+<img width="100%" src="assets/galactic-center.jpg" alt="">
 
 ## Achievements
 
@@ -86,3 +91,5 @@ I build web apps and machine learning tools. At Walkaroo, I map how information 
 - **[B.Sc. Data Science](https://danwinshaju.github.io/Danwin-portfolio/#education)** · Sri Krishna Adithya College of Arts and Science · May 2023 – Mar 2026
 
 </details>
+
+<sub>Space photography · [Moon](https://images.nasa.gov/details/PIA00302) and [Milky Way center](https://images.nasa.gov/details/PIA12348) · NASA/JPL-Caltech/ESA/CXC/STScI.</sub>
