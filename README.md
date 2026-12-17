@@ -1,4 +1,10 @@
-<h1 align="center"><img src="assets/observatory-cover.jpg" width="100%" alt="Danwin Shaju"></h1>
+<h1 align="center">Danwin Shaju</h1>
+
+<p align="center">Full-stack developer · B.Sc. Data Science</p>
+
+<p align="center">
+  <a href="#space-arcade"><img src="assets/space-platformer.gif" width="100%" alt="Animated astronaut jumping across platforms. Open the Space Arcade."></a>
+</p>
 
 <p align="center">
   <a href="#projects">Projects</a>　·　<a href="#tech-stack">Tools</a>　·　<a href="#experience">Experience</a>　·　<a href="#achievements">Achievements</a>　·　<a href="#space-arcade">Arcade</a>
@@ -132,8 +138,6 @@ Sri Krishna Adithya College of Arts and Science · May 2023 – Mar 2026. [Educa
 </details>
 
 ## Space arcade
-
-<a href="#space-arcade"><img src="assets/space-platformer.gif" width="100%" alt="Pixel astronaut leaping between platforms"></a>
 
 <details>
 <summary>Play Airlock Jump</summary>
