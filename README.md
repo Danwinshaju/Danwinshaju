@@ -1,13 +1,28 @@
-<h1 align="center">Hi, I’m Danwin Shaju 👋</h1>
+<h2>Hi, I’m Danwin Shaju 👋</h2>
+
+![Animated cover for Danwin Shaju, web development and data science](assets/cover.gif)
 <p align="center">MERN stack developer · B.Sc. Data Science · Digitalization Officer Trainee at Walkaroo</p>
 <p align="center"><a href="https://danwinshaju.github.io/Danwin-portfolio/">Portfolio</a>　·　<a href="https://www.linkedin.com/in/danwin-shaju/">LinkedIn</a></p>
 
 | [Projects · 7](#projects) | [Achievements · 9](#achievements) | [Experience · 3](#experience) |
 | :---: | :---: | :---: |
 
+## About me
+
+```javascript
+const danwin = {
+  currentRole: "Digitalization Officer Trainee at Walkaroo",
+  education: "B.Sc. Data Science",
+  interests: ["Full-stack development", "Computer vision", "Data analysis"],
+  languages: ["JavaScript", "TypeScript", "Python", "SQL"],
+  webStack: ["React", "Next.js", "Node.js", "Express", "MongoDB", "PostgreSQL"],
+  dataTools: ["PyTorch", "FastAPI", "Power BI"],
+};
+```
+
 I build web apps and machine learning tools. At Walkaroo, I map how information moves between planning, production and sales so our team can build tools around those workflows.
 
-**My stack**　React · Next.js · TypeScript · Node.js · Express · MongoDB · PostgreSQL · Python · PyTorch · Power BI
+[![React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Python and PyTorch](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,express,mongodb,postgres,python,pytorch)](#projects)
 
 ## Projects
 
