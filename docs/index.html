@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Danwin Shaju · Developer dashboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;font:15px/1.55 system-ui}main{max-width:960px;margin:auto;padding:30px 5%}header,nav,section,article,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,footer{justify-content:space-between}a{color:#79bcff;text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(36px,7vw,60px);letter-spacing:-.05em;margin:36px 0 0;line-height:1.2}p,footer,small{color:#a6b3c2}p{margin:7px 0 0}nav{margin:32px 0 0;gap:20px}nav a{color:#bbc6d4;padding:10px 0;border-bottom:3px solid transparent;font-size:14px}a[aria-current]{border-color:#ff907a;color:white}b{font-size:12px;background:#303943;border-radius:14px;padding:2px 7px}section{background:#161b22;padding:15px;border-bottom:1px solid #303843}input,select,button,.action{font:inherit;font-size:14px;border:1px solid #3d4651;background:#202730;color:#edf4ff;padding:7px 12px;border-radius:7px}input{background:#0d1117;flex:auto;min-width:120px}button,select{cursor:pointer}button:hover,.action:hover{background:#303946}article{padding:22px;justify-content:space-between}article+article{border-top:1px solid #303843}article div{flex:1 1 320px}strong{font-size:20px}small{display:block;margin-top:12px}small:before{content:"";display:inline-block;width:10px;height:10px;background:#5ee1be;border-radius:50%;margin-right:7px}article:nth-child(3n+2) small:before{background:#b39aff}article:nth-child(3n) small:before{background:#ffbd72}aside{border:1px solid #303843;border-radius:10px;overflow:hidden}footer{margin:22px 0;font-size:14px}header a:first-child{color:#7de6c8;font:16px monospace} @media(max-width:540px){nav{gap:10px}nav a{font-size:12px}article{padding:16px}input{width:100%}section{gap:8px}}
+</style>
+<main><header><a href="https://github.com/Danwinshaju">@Danwinshaju</a><a href="https://danwinshaju.github.io/Danwin-portfolio/">Portfolio ↗</a></header>
+<h1>Danwin Shaju</h1><p>MERN stack developer · Data science graduate</p>
+<nav><a href="#projects">Projects <b>7</b></a><a href="#achievements">Achievements <b>9</b></a><a href="#experience">Career <b>4</b></a></nav>
+<aside><section><input type="search" aria-label="Search current tab" id="query"><select id="filter" aria-label="Filter results"></select><button id="reset">Reset</button></section><div id="list"></div></aside>
+<footer><span id="count" aria-live="polite"></span><a href="https://github.com/trending">GitHub Trending ↗</a><a href="https://www.linkedin.com/in/danwin-shaju/">LinkedIn ↗</a></footer></main>
+<script src="data.js"></script><script>
+const tabs=[...document.querySelectorAll('nav a')],q=document.querySelector('input'),f=document.querySelector('select'),list=document.querySelector('#list')
+let rows
+function draw(){
+ const matches=rows.filter(r=>(!f.value||r[1]===f.value)&&r.slice(0,3).join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))
+ list.innerHTML=matches.map(([title,tag,desc,label,url,repo])=>'<article><div><strong><a href="'+(repo||url)+'">'+title+'</a></strong><p>'+desc+'</p><small>'+tag+(repo?'　<a href="'+repo+'">Source code ↗</a>':'')+'</small></div><a class="action" href="'+url+'">'+label+' ↗</a></article>').join('')||'<article>No matches. Try another search or reset the filters.</article>'
+ document.querySelector('#count').textContent=matches.length+' of '+rows.length+' results'
+}
+function load(){
+ const i=Math.max(0,tabs.findIndex(t=>t.hash===location.hash))
+ tabs.forEach((t,j)=>j===i?t.setAttribute('aria-current','page'):t.removeAttribute('aria-current'))
+ rows=data[i];q.value='';q.placeholder=['Search projects or tools','Search achievements or issuers','Search roles or organizations'][i]
+ f.replaceChildren(new Option(['All categories','All years','All milestones'][i],''))
+ for(const key of new Set(rows.map(r=>r[1])))f.add(new Option(key,key))
+ draw()
+}
+q.oninput=f.onchange=draw;document.querySelector('button').onclick=window.onhashchange=load;load()
+</script></html>
