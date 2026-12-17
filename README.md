@@ -1,10 +1,9 @@
 <h1 align="center">Hi, I’m Danwin Shaju 👋</h1>
 <p align="center">MERN stack developer · B.Sc. Data Science · Digitalization Officer Trainee at Walkaroo</p>
-<p align="center"><a href="https://danwinshaju.github.io/Danwin-portfolio/dashboard/"><strong>Open interactive dashboard ↗</strong></a>　·　<a href="https://danwinshaju.github.io/Danwin-portfolio/">Portfolio</a>　·　<a href="https://www.linkedin.com/in/danwin-shaju/">LinkedIn</a></p>
+<p align="center"><a href="https://danwinshaju.github.io/Danwin-portfolio/">Portfolio</a>　·　<a href="https://www.linkedin.com/in/danwin-shaju/">LinkedIn</a></p>
 
-| [7 projects](https://danwinshaju.github.io/Danwin-portfolio/dashboard/#projects) | [9 achievements](https://danwinshaju.github.io/Danwin-portfolio/dashboard/#achievements) | [3 roles](https://danwinshaju.github.io/Danwin-portfolio/dashboard/#experience) |
+| [Projects · 7](#projects) | [Achievements · 9](#achievements) | [Experience · 3](#experience) |
 | :---: | :---: | :---: |
-| [Code and demos](#projects) | [Certificates](#achievements) | [Career and education](#experience) |
 
 I build web apps and machine learning tools. At Walkaroo, I map how information moves between planning, production and sales so our team can build tools around those workflows.
 
@@ -72,5 +71,3 @@ I build web apps and machine learning tools. At Walkaroo, I map how information 
 - **[B.Sc. Data Science](https://danwinshaju.github.io/Danwin-portfolio/#education)** · Sri Krishna Adithya College of Arts and Science · May 2023 – Mar 2026
 
 </details>
-
-[My GitHub activity](https://github.com/Danwinshaju?tab=overview) · [Explore GitHub Trending ↗](https://github.com/trending)
